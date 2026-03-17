@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modak Shop</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d1b2a;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    background: #1b5e20;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+.hero h1 {
+    color: #fdd835;
+    margin-top: 10px;
+}
+
+/* Products */
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1b5e20;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+}
+
+.card button {
+    background: #fdd835;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Order Form */
+.order {
+    text-align: center;
+    padding: 30px;
+}
+
+input, textarea {
+    padding: 10px;
+    width: 80%;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button.submit {
+    background: #fdd835;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #1b5e20;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>Modak Delight 🍬</nav>
+
+<section class="hero">
+    <img src="logo.png" alt="Modak Logo">
+    <h1>Fresh Modaks Available 12 Months</h1>
+    <p>Order your favorite modaks anytime!</p>
+</section>
+
+<section class="products">
+    <div class="card">
+        <h3>Classic Modak</h3>
+        <p>₹20 each</p>
+        <button onclick="alert('Added to cart')">Order</button>
+    </div>
+
+    <div class="card">
+        <h3>Chocolate Modak</h3>
+        <p>₹30 each</p>
+        <button onclick="alert('Added to cart')">Order</button>
+    </div>
+
+    <div class="card">
+        <h3>Kaju Modak</h3>
+        <p>₹40 each</p>
+        <button onclick="alert('Added to cart')">Order</button>
+    </div>
+</section>
+
+<section class="order">
+    <h2>Place Your Order</h2>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="text" placeholder="Phone Number"><br>
+    <textarea placeholder="Enter your order details"></textarea><br>
+    <button class="submit">Submit Order</button>
+</section>
+
+<footer>
+    © 2026 Modak Shop | All Rights Reserved
+</footer>
+
+</body>
+</html>
